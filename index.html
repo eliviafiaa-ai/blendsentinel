@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BlendSentinel — paid Blend pool-risk API for AI agents</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#0b1020;color:#e8ecf8;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.55}
+h1{margin-bottom:4px}.sub{color:#aab4d4;margin-top:0}
+.card{background:#141b33;border:1px solid #26315c;border-radius:14px;padding:20px;margin:18px 0}
+.g{font-size:76px;font-weight:800;line-height:1;color:#ffb454}
+.row{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+code,pre{background:#0e1430;border-radius:8px}code{padding:2px 6px;word-break:break-all}
+pre{padding:14px;overflow:auto}
+a{color:#8db4ff}.small{color:#aab4d4;font-size:14px}
+</style></head><body>
+<h1>🛡️ BlendSentinel</h1>
+<p class="sub">Paid per-query Blend pool-risk API for AI agents — x402 on Stellar testnet (0.01 USDC), live Blend mainnet data (read-only), Soroban attestation.</p>
+
+<div class="card">
+<div class="row"><div class="g">D</div>
+<div><strong>Blend Fixed v2.1 — score 48/100</strong><br>
+Supply ≈ $91.65M at proof time. Deterministic A–E grade from utilization,
+backstop coverage + queued-for-withdrawal, oracle staleness, borrow
+concentration (HHI), emissions expiry, and pool status.</div></div>
+<p class="small">Sample result from the proof run. The live paid endpoint runs locally
+(<code>npm start</code> + <code>npm run demo</code>) — a browser can't pay the
+x402 challenge, agents do that automatically with a spend cap.</p>
+</div>
+
+<div class="card">
+<h2>Proof (Stellar testnet)</h2>
+<ul>
+<li>x402 settlement tx: <code>cd541021e3a54eeba5af05abb052f3bc190fe92b839c5c1d0e40b476db047b44</code></li>
+<li>Attestation contract: <code>CDDLIG2OUXKCE2BQ2OJSA6Y74DNAEZVXZWHWUTFCUNTQKFYOBZ46DMME</code></li>
+<li>Attest tx: <code>feeb907ece1523fc9107f0b809c5d317fd1e71123be39bc033ac6de6252227e1</code></li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Run it</h2>
+<pre>npm i
+npm test                 # risk engine tests (6/6)
+node src/cli.js fixed    # free live report, no payment
+npm start                # paid API on :4021 (testnet)
+npm run demo             # agent pays 0.01 USDC, prints grade</pre>
+<p class="small">Source: <a href="https://github.com/eliviafiaa-ai/blendsentinel">github.com/eliviafiaa-ai/blendsentinel</a>.
+Mainnet is read-only; payments/contracts are testnet. Not financial advice.</p>
+</div>
+</body></html>
