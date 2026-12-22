@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+target/
+*.key
+*.pem
+*.secret
+*secret*.json
+keypair*.json
